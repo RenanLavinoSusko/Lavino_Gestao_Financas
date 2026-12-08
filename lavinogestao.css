@@ -1,0 +1,142 @@
+/*Letras*/
+@import url('https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Tangerine:wght@400;700&display=swap');
+
+
+/*Variaveis*/
+:root {
+    --cor1: #061826;
+    --cor2: #0B2336;
+    --cor3: #E7BA5E;
+    --cor4: #C49338;
+    --cor5: #F4F6F8;
+    --cor6: #0c2e46;
+
+    --letrat: 'Ballet';
+    --letrap: "Tangerine";
+}
+
+/*regra, html, body*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+    width: 100%;
+}
+
+body {
+    color: var(--cor5);
+    background-color: var(--cor2);
+    font: 400 2em var(--letrap), 'cursive';
+}
+
+/*Header*/
+header {
+    background-color: var(--cor1);
+    position: relative;
+}
+
+h1 {
+    font: 400 3em var(--letrat), 'cursive';
+    padding: 0 0.5em;
+}
+
+header >  ul {
+    display: inline-block;
+    list-style: none;
+    position: absolute;
+    top: 25%;
+    right: 10%;
+}
+
+header > ul > li {
+    display: inline-block;
+    margin: 1em;
+}
+
+header > ul > li > a > img:hover {
+    background-color: #8a8a8ab2;
+    aspect-ratio: 1 / 1;
+    width: 32px;
+}
+
+/*Main*/
+main {
+    position: relative;
+}
+
+/*Seção do topo*/
+#inicio {
+    min-width: 10em;
+    max-width: 30em;
+
+    margin: 1em auto;
+    padding: 0 1em;
+
+    background-color: var(--cor6);
+
+    border-radius: 10px 0 10px 0;
+    box-shadow: 1px 1px 20px var(--cor6);
+}
+
+/*Seção dos itens em movimento*/
+/* Área do carrossel */
+#loopmovimentolado {
+    width: 100%;
+    margin: 1em 0;
+    overflow: hidden;
+}
+
+#loopmovimentolado > h2 {
+    display: block;
+    text-align: center;
+    margin-bottom: 0.5em;
+}
+
+/* Janela visível */
+#cardsemmovimento {
+    position: relative;
+    width: 100%;
+    height: 15em;
+    overflow: hidden;
+}
+
+/* Cards */
+.movimentando {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 9em;
+    height: 15em;
+
+    box-sizing: border-box;
+    text-align: center;
+    border: 1px solid var(--cor6);
+    box-shadow: 7px 5px 1em var(--cor6);
+
+    flex-shrink: 0;
+}
+
+/* Efeito de tamanho */
+.movimentando.cresce_diminui {
+    width: 4em;
+    height: 7em;
+}
+
+/*Titulo em degrade*/
+.letras_cordegrade {
+    font-family: var(--letrat);
+
+    background-image: linear-gradient(90deg, var(--cor4), var(--cor3), var(--cor4));
+
+    /*Limita o tamanho do gradiente nas letras*/
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
