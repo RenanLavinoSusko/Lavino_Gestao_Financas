@@ -1,6 +1,5 @@
 /*Letras*/
-@import url('https://fonts.googleapis.com/css2?family=Ballet:opsz@16..72&family=Tangerine:wght@400;700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Libre+Caslon+Display&display=swap');
 
 /*Variaveis*/
 :root {
@@ -11,8 +10,8 @@
     --cor5: #F4F6F8;
     --cor6: #0c2e46;
 
-    --letrat: 'Ballet';
-    --letrap: "Tangerine";
+    --letrat: 'Libre Caslon Display';
+    --letrap: "Italiana";
 }
 
 /*regra, html, body*/
@@ -25,12 +24,14 @@
 html {
     min-height: 100%;
     width: 100%;
+    overflow-x: clip;
 }
 
 body {
     color: var(--cor5);
     background-color: var(--cor2);
     font: 400 2em var(--letrap), 'cursive';
+    overflow-x: clip;
 }
 
 /*Header*/
@@ -98,10 +99,9 @@ main {
 
 /* Janela visível */
 #cardsemmovimento {
-    position: relative;
-    width: 100%;
+    position: absolute;
+    width: 9em;
     height: 15em;
-    overflow: hidden;
 }
 
 /* Cards */
@@ -110,21 +110,17 @@ main {
     top: 0;
     left: 0;
 
-    width: 9em;
-    height: 15em;
+    width: 288px;
+    height: 480px;
+    display: block;
 
     box-sizing: border-box;
     text-align: center;
     border: 1px solid var(--cor6);
-    box-shadow: 7px 5px 1em var(--cor6);
+    box-shadow: 7px 7px 1em var(--cor6);
 
     flex-shrink: 0;
-}
-
-/* Efeito de tamanho */
-.movimentando.cresce_diminui {
-    width: 4em;
-    height: 7em;
+    font: 400 0.7em var(--letrap);
 }
 
 /*Titulo em degrade*/
@@ -139,4 +135,54 @@ main {
 
     color: transparent;
     -webkit-text-fill-color: transparent;
+}
+
+@media (max-width: 1437px) {
+    h1 {
+        font-size: 3em;
+        width: 800px;
+    }
+
+    header > ul {
+        top: 25%;
+        right: 10%;
+    }
+}
+
+@media (max-width: 993px) {
+    h1 {
+        font-size: 2em;
+        width: 600px;
+    }
+    header > ul {
+        top: 20%;
+        right: 0%;
+    }
+}
+
+@media (max-width: 761px) {
+    h1 {
+        font-size: 2em;
+        width: 400px;
+    }
+
+    header > ul {
+        top: 25%;
+        right: 0%;
+    }
+}
+
+@media (max-width: 761px) {
+    h1 {
+        font-size: 1em;
+        width: 200px;
+    }
+
+    header > ul {
+        top: 25%;
+        right: 0%;
+    }
+    header > ul > li {
+        margin: 0.5em
+    }
 }
